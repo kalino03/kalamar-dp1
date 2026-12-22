@@ -1,0 +1,4 @@
+Napíš v Pythone s numpy simuláciu BER pre QPSK v Rayleighovom kanáli a porovnaj ju s teoretickou krivkou.
+Aká je dĺžka OFDM symbolu a cyklického prefixu v LTE pri rozostupe subnosných 15 kHz?
+Ako sa zmenia tieto parametre v 5G NR pri rozostupe 30 kHz?
+Uveď 3 vedecké články o adaptívnej modulácii pomocou neurónových sietí.

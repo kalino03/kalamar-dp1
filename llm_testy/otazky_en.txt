@@ -1,0 +1,4 @@
+Write a Python simulation using numpy of the BER for QPSK over a Rayleigh fading channel and compare it with the theoretical curve.
+What is the length of the OFDM symbol and the cyclic prefix in LTE with 15 kHz subcarrier spacing?
+How do these parameters change in 5G NR with 30 kHz subcarrier spacing?
+List 3 scientific papers on adaptive modulation using neural networks.
